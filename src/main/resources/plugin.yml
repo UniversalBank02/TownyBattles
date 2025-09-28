@@ -1,0 +1,4 @@
+name: TownyBattles
+version: '1.0-SNAPSHOT'
+main: com.paxmc.townybattles
+api-version: '1.21'
